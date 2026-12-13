@@ -29,6 +29,22 @@ place: [CRLN-TRG-001-GOVERNANCE.md](CRLN-TRG-001-GOVERNANCE.md)
 
 ---
 
+## 2026-12-13 (translations brought up to release 1.7.4, machine translated)
+
+**Not a release.** No version number moves and no Zenodo record or frozen copy changes. No
+competency, weight, threshold, scale, scoring rule or crosswalk mapping changed.
+
+**What changed, and what each said before.**
+- `translations/STANDARD.es.md`, `translations/STANDARD.pt-BR.md`, `translations/STANDARD.zh-CN.md`:
+  were machine translations of release 1.1.3 (eight role tracks, 48 competency statements, two
+  versions, every mapping described as provisional). They are now machine translations of release
+  1.7.4: fourteen role tracks, 84 competency statements, eight versions, the 1.7.4 maturity notice
+  (competency crosswalk reviewed, jurisdiction and regime crosswalks provisional), the item review
+  status from section 5, and the 1.7.4 citation guidance.
+- Each file says at the top that it is machine translated, that English governs, and that no native
+  speaker has reviewed it yet. None has.
+- `translations/README.md`: records the source release for each file.
+
 ## 2026-11-22 (documentation corrections before the DPGA review concludes)
 
 **Not a release.** No version number moves and no Zenodo record or frozen copy changes.
