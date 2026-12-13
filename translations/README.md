@@ -9,8 +9,13 @@ stated plainly on every file rather than buried, because a mistranslated
 competency statement in a framework somebody mandates is a real problem and not a
 cosmetic one. ICH publishes its own translations on the same basis.
 
+Each file was machine translated from English release **1.7.4** on 2026-12-13,
+replacing machine translations of release 1.1.3. No native speaker has reviewed
+any of them yet.
+
 They cover the **adoptable core**: purpose and scope, the ten canonical domains,
-the role tracks, and the licence and maturity notices. They deliberately do not
+the fourteen role tracks, the licence and maturity notices, and the item review
+status. They deliberately do not
 translate the standards crosswalk tables, because ICH E6(R3) section numbering and
 JTF identifiers are language-independent and translating the surrounding prose
 without the authority to reinterpret a regulatory citation would add risk without
@@ -33,8 +38,8 @@ fastest way to improve these, and the most welcome contribution this repository
 can receive. Open a pull request or an issue. Credit is given in `CHANGELOG.md`
 unless you ask otherwise.
 
-| file | language | status |
-|---|---|---|
-| `STANDARD.es.md` | Español | unofficial, awaiting native review |
-| `STANDARD.pt-BR.md` | Português (Brasil) | unofficial, awaiting native review |
-| `STANDARD.zh-CN.md` | 简体中文 | unofficial, awaiting native review |
+| file | language | translated from | status |
+|---|---|---|---|
+| `STANDARD.es.md` | Español | 1.7.4 | machine translated, unofficial, awaiting native review |
+| `STANDARD.pt-BR.md` | Português (Brasil) | 1.7.4 | machine translated, unofficial, awaiting native review |
+| `STANDARD.zh-CN.md` | 简体中文 | 1.7.4 | machine translated, unofficial, awaiting native review |
