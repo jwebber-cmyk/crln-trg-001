@@ -50,7 +50,7 @@ relationship that does not exist, or use this list as a sales prospect list.
 
 <!-- BEGIN GENERATED REGISTER -->
 
-*3 organisations have declared use of CRLN-TRG-001. This is a floor, not a count:
+*6 organisations have declared use of CRLN-TRG-001. This is a floor, not a count:
 the licence lets anyone use the framework without telling us, so this register can only ever
 show those who chose to say so.*
 
@@ -61,6 +61,7 @@ show those who chose to say so.*
 | Clinical Investigations of Texas | United States | 1.7.4 | Clinical Investigations of Texas uses CRLN-TRG-001 for staff onboarding and competency training. | https://clinicalinvestigationsoftexas.com/ |
 | Quality Clinical Research | United States | 1.7.4 | Quality Clinical Research uses CRLN-TRG-001 for standardized staff training and fundamentals competency tracking. | https://qcrnetwork.com/ |
 | Monocytes d.o.o. | Croatia | 1.7.4 | Monocytes d.o.o. uses CRLN-TRG-001 in its site readiness trainings, alongside its frameworks, checklists and live expert sessions. | https://www.monocytes.eu/ |
+| Health Step Finland Oy | Finland | 1.7.4 | Used as one competency reference for mapping and reviewing Health Step's own study coordinator training and onboarding. Health Step's training program is its own and is not based on CRLN, and Health Step does not use the CRLN platform. | |
 
 <!-- END GENERATED REGISTER -->
 
