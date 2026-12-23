@@ -34,7 +34,7 @@ requires them — the scale is designed to be applied by a human rater.
 
 ## Before you adopt: what is provisional
 
-Adopting a standard means inheriting its maturity. As of release 1.7.4:
+Adopting a standard means inheriting its maturity. As of release 1.7.5:
 
 - **The competency crosswalk to ICH E6(R3) Annex 1 and the JTF framework has had
   subject matter expert review; the jurisdiction and regime crosswalks are
@@ -90,7 +90,7 @@ the next adopter.
 
 ## Implementation checklist
 
-1. Read `CRLN-TRG-001-Standard-v1.7.4.md` (human) and `crln-trg-001.json` (machine).
+1. Read `CRLN-TRG-001-Standard-v1.7.5.md` (human) and `crln-trg-001.json` (machine).
 2. Note the version you are adopting and record it. Published versions are
    immutable, so a stated version is a stable reference.
 3. Check the crosswalk rows and jurisdiction rows you depend on, and note which are

@@ -11,7 +11,8 @@ cosmetic one. ICH publishes its own translations on the same basis.
 
 Each file was machine translated from English release **1.7.4** on 2026-12-13,
 replacing machine translations of release 1.1.3. No native speaker has reviewed
-any of them yet.
+any of them yet. The release line in each file now reads 1.7.5, because 1.7.5 changed only ICH
+E6(R3) references, which these files do not carry. The translated text itself is still from 1.7.4.
 
 They cover the **adoptable core**: purpose and scope, the ten canonical domains,
 the fourteen role tracks, the licence and maturity notices, and the item review

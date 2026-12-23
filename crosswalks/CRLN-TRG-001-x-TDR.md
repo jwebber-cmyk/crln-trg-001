@@ -6,7 +6,7 @@ Methodology Review Board has checked it. It carries none of the review that the
 ICH E6(R3) Annex 1 crosswalk carries, and it must not be cited as though it does.
 Corrections are more welcome than agreement: `standard@crln-learn.com`.
 
-CRLN-TRG-001 version 1.7.4 · revised 2026-09-27 · id `CRLN-TRG-001-X-TDR`
+CRLN-TRG-001 version 1.7.5 · revised 2026-09-27 · id `CRLN-TRG-001-X-TDR`
 
 > **Correction, 2026-09-27.** Competency 45 previously read "CRLN renders in 60 languages". The catalog holds 74. The figure was stale and understated, and it was also undefined: four different language counts exist and the sentence named none of them. It now states all four with what each measures. This file also carried the version stamp 1.7.1 while shipping inside the v1.7.2 and v1.7.3 publication snapshots; the stamp now tracks the release it ships in.
 

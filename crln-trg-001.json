@@ -2,7 +2,7 @@
   "$schema": "https://crln-learn.com/schemas/competency-framework/v1.json",
   "framework_id": "CRLN-TRG-001",
   "framework_name": "CRLN Clinical Research Competency & Assessment Framework",
-  "version": "1.7.4",
+  "version": "1.7.5",
   "status": "published-sme-reviewed",
   "publisher": "Clinical Research Learning Network LLC",
   "license": "CC-BY-4.0",
@@ -194,7 +194,8 @@
           "safety_critical": false,
           "refs": [
             "ICH E6(R3) §2.5",
-            "§3.4"
+            "ICH E6(R3) §2.4",
+            "ICH E6(R3) §2.7.2"
           ]
         }
       ]
@@ -209,7 +210,8 @@
           "weight": 0.1,
           "safety_critical": false,
           "refs": [
-            "ICH E6(R3) §3.15.2",
+            "ICH E6(R3) §3.7",
+            "ICH E6(R3) §3.11.4.5.2",
             "21 CFR §312.53"
           ]
         },
@@ -293,7 +295,8 @@
           "refs": [
             "21 CFR §312",
             "21 CFR §56",
-            "ICH E6(R3) §3"
+            "ICH E6(R3) §3.8",
+            "ICH E6(R3) §1.1"
           ]
         },
         {
@@ -303,7 +306,9 @@
           "weight": 0.2,
           "safety_critical": false,
           "refs": [
-            "ICH E6(R3) §3.15.2",
+            "ICH E6(R3) §3.7",
+            "ICH E6(R3) §3.8",
+            "ICH E6(R3) §3.11.4.5.2",
             "CTMS Governance"
           ]
         },
@@ -427,7 +432,8 @@
           "safety_critical": false,
           "refs": [
             "ICH E6(R3) §3.10",
-            "§5.13"
+            "ICH E6(R3) §3.1.4",
+            "ICH E6(R3) §3.2"
           ]
         },
         {
@@ -479,7 +485,7 @@
           "safety_critical": false,
           "refs": [
             "ICH E6(R3) §3.11.4",
-            "§8"
+            "ICH E6(R3) §3.9.6"
           ]
         }
       ]
@@ -506,7 +512,8 @@
           "safety_critical": false,
           "refs": [
             "21 CFR 56",
-            "ICH E6(R3) §3"
+            "ICH E6(R3) §3.8.2",
+            "ICH E6(R3) §1.1"
           ]
         },
         {
@@ -516,7 +523,9 @@
           "weight": 0.15,
           "safety_critical": false,
           "refs": [
-            "ICH E6(R3) §3.12",
+            "ICH E6(R3) Appendix B",
+            "ICH E6(R3) §3.8",
+            "ICH E6(R3) §1.4.7",
             "21 CFR 312.30"
           ]
         },
@@ -527,8 +536,8 @@
           "weight": 0.15,
           "safety_critical": false,
           "refs": [
-            "ICH E6(R3) §2",
-            "§5.0"
+            "ICH E6(R3) §3.9.2",
+            "ICH E6(R3) §3.8.1"
           ]
         },
         {
@@ -637,7 +646,7 @@
           "safety_critical": false,
           "refs": [
             "ICH E6(R3) §2.1",
-            "§4.2"
+            "ICH E6(R3) §2.3"
           ]
         },
         {
@@ -690,7 +699,8 @@
           "weight": 0.15,
           "safety_critical": false,
           "refs": [
-            "ICH E6(R3) §2.1",
+            "ICH E6(R3) §2.5.2",
+            "ICH E6(R3) §2.4",
             "Declaration of Helsinki"
           ]
         }
@@ -717,7 +727,7 @@
           "weight": 0.15,
           "safety_critical": false,
           "refs": [
-            "ICH E6(R3) §2.9",
+            "ICH E6(R3) §2.8",
             "21 CFR Part 50"
           ]
         },
@@ -728,7 +738,7 @@
           "weight": 0.15,
           "safety_critical": false,
           "refs": [
-            "ICH E6(R3) §2.6"
+            "ICH E6(R3) §2.5"
           ]
         },
         {
@@ -738,7 +748,8 @@
           "weight": 0.2,
           "safety_critical": true,
           "refs": [
-            "ICH E6(R3) §2.8"
+            "ICH E6(R3) §2.7.1",
+            "ICH E6(R3) §2.7.2"
           ]
         },
         {
@@ -748,7 +759,7 @@
           "weight": 0.1,
           "safety_critical": false,
           "refs": [
-            "ICH E6(R3) §4.1",
+            "ICH E6(R3) §2.12",
             "ALCOA+"
           ]
         },
@@ -809,7 +820,7 @@
           "weight": 0.2,
           "safety_critical": true,
           "refs": [
-            "ICH E6(R3) §2.11",
+            "ICH E6(R3) §2.7.2",
             "ICH E2A"
           ]
         },
@@ -859,8 +870,8 @@
           "weight": 0.2,
           "safety_critical": true,
           "refs": [
-            "ICH E6(R3) §2.9",
-            "§2.10"
+            "ICH E6(R3) §2.11",
+            "ICH E6(R3) §2.10"
           ]
         },
         {
@@ -955,8 +966,8 @@
           "weight": 0.2,
           "safety_critical": true,
           "refs": [
-            "ICH E6(R3) §2.11",
-            "§2.3",
+            "ICH E6(R3) §2.7.2",
+            "ICH E6(R3) §2.3",
             "ICH E2A"
           ]
         },
@@ -1028,7 +1039,7 @@
           "weight": 0.15,
           "safety_critical": true,
           "refs": [
-            "ICH E6(R3) §2.11"
+            "ICH E6(R3) §2.7.2"
           ]
         },
         {
@@ -1131,7 +1142,7 @@
   "notes": [
     "84 competency IDs total (14 role tracks × 6 domains). Corrected 2026-11-12: this note previously read 18 IDs, 3 roles. These IDs are the stable anchors that CRLN-issued verifiable credentials reference (moat build #1).",
     "Domain weights sum to 1.00 within each role and reflect regulatory significance and frequency of GCP findings.",
-    "This JSON is the machine-readable form of the CRLN-TRG-001 specification (release 1.7.4 as of 2026-11-12; this note previously said v1.0); the human-readable spec and change log live alongside it."
+    "This JSON is the machine-readable form of the CRLN-TRG-001 specification (release 1.7.5; until 2026-11-12 this note said v1.0); the human-readable spec and change log live alongside it."
   ],
   "domain_code_semantics": "Domain codes D1-D6 are POSITIONAL WITHIN A ROLE. D1 for a CRA and D1 for a CDM are different competencies. Compare using the fully-qualified id (CRLN-<ROLE>-<Dn>), never the bare code.",
   "governance": {
