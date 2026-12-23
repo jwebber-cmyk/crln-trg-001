@@ -29,6 +29,46 @@ place: [CRLN-TRG-001-GOVERNANCE.md](CRLN-TRG-001-GOVERNANCE.md)
 
 ---
 
+## 1.7.5, 2026-12-23 (ICH E6(R3) references corrected)
+
+Zenodo record: not published yet. The DOI is added here after publication.
+
+PATCH. No competency, weight, safety flag, scale or scoring rule changed.
+
+All 84 competencies were checked against the adopted ICH E6(R3) text. Nineteen references are corrected:
+
+- 3 cited a section that does not exist in E6(R3): PM-D1 (5.13), PM-D6 (8), RA-D4 (5.0).
+- 14 cited a section about something else: CRC-D6, CRA-D1, CTA-D3, RA-D3, PI-D1, PI-D6, SUBI-D2, SUBI-D3, SUBI-D4, SUBI-D5, RN-D4, PHARM-D2, DCT-D4, ASSIST-D4. Five are safety critical: SUBI-D4, RN-D4, PHARM-D2, DCT-D4, ASSIST-D4.
+- 2 cited the whole Sponsor chapter: CTA-D2, RA-D2. Release 1.1.3 had already corrected these two.
+
+| Competency | Cited in 1.7.4 | Cited in 1.7.5 |
+|---|---|---|
+| CRLN-CRC-D6 | ICH E6(R3) §2.5; §3.4 | ICH E6(R3) §2.5; ICH E6(R3) §2.4; ICH E6(R3) §2.7.2 |
+| CRLN-CRA-D1 | ICH E6(R3) §3.15.2; 21 CFR §312.53 | ICH E6(R3) §3.7; ICH E6(R3) §3.11.4.5.2; 21 CFR §312.53 |
+| CRLN-CTA-D2 | 21 CFR §312; 21 CFR §56; ICH E6(R3) §3 | 21 CFR §312; 21 CFR §56; ICH E6(R3) §3.8; ICH E6(R3) §1.1 |
+| CRLN-CTA-D3 | ICH E6(R3) §3.15.2; CTMS Governance | ICH E6(R3) §3.7; ICH E6(R3) §3.8; ICH E6(R3) §3.11.4.5.2; CTMS Governance |
+| CRLN-PM-D1 | ICH E6(R3) §3.10; §5.13 | ICH E6(R3) §3.10; ICH E6(R3) §3.1.4; ICH E6(R3) §3.2 |
+| CRLN-PM-D6 | ICH E6(R3) §3.11.4; §8 | ICH E6(R3) §3.11.4; ICH E6(R3) §3.9.6 |
+| CRLN-RA-D2 | 21 CFR 56; ICH E6(R3) §3 | 21 CFR 56; ICH E6(R3) §3.8.2; ICH E6(R3) §1.1 |
+| CRLN-RA-D3 | ICH E6(R3) §3.12; 21 CFR 312.30 | ICH E6(R3) Appendix B; ICH E6(R3) §3.8; ICH E6(R3) §1.4.7; 21 CFR 312.30 |
+| CRLN-RA-D4 | ICH E6(R3) §2; §5.0 | ICH E6(R3) §3.9.2; ICH E6(R3) §3.8.1 |
+| CRLN-PI-D1 | ICH E6(R3) §2.1; §4.2 | ICH E6(R3) §2.1; ICH E6(R3) §2.3 |
+| CRLN-PI-D6 | ICH E6(R3) §2.1; Declaration of Helsinki | ICH E6(R3) §2.5.2; ICH E6(R3) §2.4; Declaration of Helsinki |
+| CRLN-SUBI-D2 | ICH E6(R3) §2.9; 21 CFR Part 50 | ICH E6(R3) §2.8; 21 CFR Part 50 |
+| CRLN-SUBI-D3 | ICH E6(R3) §2.6 | ICH E6(R3) §2.5 |
+| CRLN-SUBI-D4 | ICH E6(R3) §2.8 | ICH E6(R3) §2.7.1; ICH E6(R3) §2.7.2 |
+| CRLN-SUBI-D5 | ICH E6(R3) §4.1; ALCOA+ | ICH E6(R3) §2.12; ALCOA+ |
+| CRLN-RN-D4 | ICH E6(R3) §2.11; ICH E2A | ICH E6(R3) §2.7.2; ICH E2A |
+| CRLN-PHARM-D2 | ICH E6(R3) §2.9; §2.10 | ICH E6(R3) §2.11; ICH E6(R3) §2.10 |
+| CRLN-DCT-D4 | ICH E6(R3) §2.11; §2.3; ICH E2A | ICH E6(R3) §2.7.2; ICH E6(R3) §2.3; ICH E2A |
+| CRLN-ASSIST-D4 | ICH E6(R3) §2.11 | ICH E6(R3) §2.7.2 |
+
+Releases 1.7.1 to 1.7.4 all carry these errors, although the standard said the references had been verified in 1.1.3. The 1.7.0 entry below says its references were extracted from the scoring implementation. How the older numbers got in was not traced.
+
+**Limits.** The check was done with AI readers against the guideline text, and no human expert has confirmed it yet. Four more references are undecided and unchanged, waiting for an expert: SUBI-D6, LAB-D4, LAB-D5 and LAB-D6. Twelve others cite a real section but a better one may exist. References to sources other than E6(R3) were not checked.
+
+SPEC.md no longer says the domains cite E6(R3) sections 3 to 8.
+
 ## 2026-12-13 (translations brought up to release 1.7.4, machine translated)
 
 **Not a release.** No version number moves and no Zenodo record or frozen copy changes. No

@@ -225,7 +225,8 @@ Anyone may propose one. No account, affiliation or fee is required.
 
 Corrections of fact — a mis-cited regulation, a renumbered section — are treated as urgent and
 do not wait for a scheduled release. Version 1.1.3 was exactly this: 38 of 48 domains cited
-ICH E6(R2) section numbers while labelled R3.
+ICH E6(R2) section numbers while labelled R3. The correction did not carry into releases 1.7.1 to
+1.7.4 and was made again in 1.7.5.
 
 ## 5. Appeals
 

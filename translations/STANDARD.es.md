@@ -10,7 +10,7 @@
 
 **Editor:** CRLN — Clinical Research Learning Network · crln-learn.com
 **Autor:** Joshua Webber, Fundador — ORCID 0009-0005-2538-8333
-**Versión:** 1.7 · **Publicación:** 1.7.4 (2026-09-29) · **Tipo:** Norma / Documentación
+**Versión:** 1.7 · **Publicación:** 1.7.5 (2026-12-23) · **Tipo:** Norma / Documentación
 **DOI de concepto (todas las versiones):** 10.5281/zenodo.22049549
 
 **Licencia:** Este marco y la tabla de correspondencias con las normas que

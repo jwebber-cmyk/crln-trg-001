@@ -3,7 +3,7 @@
 
 **Publisher:** CRLN — Clinical Research Learning Network · crln-learn.com  
 **Author:** Joshua Webber, Founder — ORCID [0009-0005-2538-8333](https://orcid.org/0009-0005-2538-8333)  
-**Version:** 1.7 · **Release:** 1.7.4 (2026-09-29) · **Type:** Standard / Documentation  
+**Version:** 1.7 · **Release:** 1.7.5 (2026-12-23) · **Type:** Standard / Documentation  
 **Concept DOI (all versions):** [10.5281/zenodo.22049549](https://doi.org/10.5281/zenodo.22049549)
 
 **License:** This framework and the standards crosswalk herein are licensed **Creative Commons Attribution 4.0 International (CC BY 4.0)**. The CRLN Readiness Index measurement engine, item parameters, calibrations, and underlying data are proprietary and are **not** licensed hereunder.
@@ -56,6 +56,8 @@ CRLN-TRG-001 organizes clinical-research competency into ten canonical domains (
 CRLN operationalizes recognized standards rather than inventing its own. Each canonical domain maps to the Joint Task Force Clinical Trial Competency Framework and to ICH E6(R3), with a short topic label for each. Section references use **ICH E6(R3) Annex 1** numbering throughout, taken from the adopted guideline. *(Competency mappings reviewed 2026-09-21: all ten canonical domain mappings were reviewed by a practicing site director who recorded agreement on all ten and a written rationale specific to nine of them, and confirmed by two further reviewers. Jurisdiction and regime mappings remain provisional and unreviewed.)*
 
 > *Correction, 2026-09-01 (release 1.1.3): until this release, 38 of the 48 competency domains cited ICH E6(R2) section numbers — §4 for the Investigator, §5 for the Sponsor, §8 for Essential Documents — under an "ICH E6(R3)" label. R3 Annex 1 places those at §2, §3 and Appendix C. The mappings were right; the addresses were wrong. They now use verified R3 Annex 1 anchors.*
+
+> *Correction, 2026-12-23 (release 1.7.5): the note above was not true of releases 1.7.1 to 1.7.4. In those releases 17 of the 84 competencies cited an ICH E6(R3) section that does not exist (3) or is about something else (14), and 2 more cited the whole Sponsor chapter. All 19 are corrected in 1.7.5 against the adopted guideline. See the change log.*
 
 | CRLN | Domain | JTF domain | ICH E6(R3) area | Topic |
 |---|---|---|---|---|
